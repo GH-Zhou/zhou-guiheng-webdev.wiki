@@ -1,4 +1,4 @@
-I decided to use Lufthansa open API to complete my project.
+I decided to use [Lufthansa Open API](https://developer.lufthansa.com) to complete my project.
 
 # Introduction to Lufthansa Open API
 Lufthansa Open API offers the following data access:
