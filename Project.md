@@ -29,19 +29,19 @@ Passengers, who have registered as the frequent flyer members, although offered 
 # Human Users
 1. General Passenger (GP, a general frequent flyer of Lufthansa);
 1. Elite Passenger (EP, a frequent flyer member of Lufthansa with a status of Senator or above);
-1. Website Administrator (WA).
+1. A Cabin Crew Member (CC).
 
 ## Goals the users can accomplish
 1. A GP can book flights, search flight schedules, track flight statuses;
 1. A EP can accomplish all a GP can do and can order inflight meals, and request for other special services;
-1. A WA can create / read / update / delete passengers, flights, airports, airlines, lounges, aircrafts.
+1. A CC can view the manifest of a flight, know who else are making up the cabin crew, and learn about the special requests from passengers.
 
 ## Relations with other users
-1. A GP can send messages to / read profile of / follow other passengers including EP and website administrator;
-1. A EP can send messages to / read profile of / follow other passengers including GP and website administrator;
-1. A WA can send messages to / create / read / update / delete passengers.
+1. A GP can send messages to / read profile of / follow other passengers including EP, and receive services from many CCs;
+1. A EP can send messages to / read profile of / follow other passengers including GP, and receive services from many CCs;
+1. A CC can read profile of / offer services to passengers, and can know other CCs.
 
 ## Relations with domain objects
 1. A GP can book many flights, and travel to many places (airports);
 1. A EP can also book many flights, and travel to many places (airports);
-1. A WA can create / read / update / delete many flights or passengers.
+1. A CC can serve many passengers, and travel in many flights.
