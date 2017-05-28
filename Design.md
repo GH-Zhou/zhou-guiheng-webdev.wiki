@@ -6,4 +6,4 @@
 
 2. Users: General Passenger (GP) has at least four attributes (Name, ID, DateOfBirth, and Mileage), and at least three methods (bookFlight, searchFlight, and askService). Elite Passenger (EP) can do all that GP can do (by inheriting from GP) and are granted two extra methods (orderLounge, orderFoods). Cabin Crew (CC) has at least three attributes (Name, ID, Airlines), and has at least three methods (findCrewMember, showManifest, serve). CC can serve the GP/EP, GP/EP can also ask CC for service.
 
-3. Domain Objects: Flight serves as the main object, has at least 10 attributes and 3 methods. It can be directly associated with GP/EP, CC, airport, and aircraft. Other domain objects are expanded from Flight.
+3. Domain Objects: Flight serves as the main object, has at least 10 attributes. It can be directly associated with GP/EP, CC, airport, and aircraft. Other domain objects are expanded from Flight.
