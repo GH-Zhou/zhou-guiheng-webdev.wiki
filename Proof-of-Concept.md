@@ -13,4 +13,4 @@ After clicking on "Search", a list of flights are shown.
 And you can click "More Info" at the end of each line for more concrete information of this flight, and you'll be directed to Flight Status page.
 
 # Flight status for a particular flight (Flight Status Page)
-![](https://raw.githubusercontent.com/GH-Zhou/zhou-guiheng-webdev/master/public/project/images/Flight%20Status%20Page.png)
+![](https://raw.githubusercontent.com/GH-Zhou/zhou-guiheng-webdev/master/public/project/images/Flight%20Status%20Response%20Page.png)
