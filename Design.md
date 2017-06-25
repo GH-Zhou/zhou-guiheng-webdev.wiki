@@ -1,5 +1,5 @@
 # Class Diagram
-![](https://raw.githubusercontent.com/GH-Zhou/zhou-guiheng-webdev/master/public/project/images/Class%20Diagram%20for%20the%20Project%20of%20CS5610%20Webdev.png)
+![](https://raw.githubusercontent.com/GH-Zhou/zhou-guiheng-webdev/master/public/project/images/Class%20Diagram%20for%20the%20Project.png)
 
 # Description of Design
 1. Special users (administrator and anonymous user) are not included in the class diagram. Administrator can Create/Read/Update/Delete all the instances of the classes in the diagram. Anonymous user can only view the homepage.
