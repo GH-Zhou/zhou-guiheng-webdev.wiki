@@ -1,5 +1,5 @@
 I decided to use [Lufthansa Open API](https://developer.lufthansa.com) to complete my project.
-_**(NOTE: When you try to fetch the data from this API, there's possibility that the API will response as 5xx SERVER ERROR due to the malfunction of Lufthansa API server (this seldom occurs but I still need to clarify it.). If you do, please contact me and I'll inform Lufthansa developer center and they shall fix it asap.)**_
+_**(NOTE: When you try to fetch the data from this API, there's possibility that the API will give a response of 5xx SERVER ERROR due to the malfunction of Lufthansa API server (this seldom occurs but I still need to clarify it.). If you do, please contact me and I'll inform Lufthansa developer center and they shall fix it asap.)**_
 
 # Introduction to Lufthansa Open API
 Lufthansa Open API offers the following data access:
