@@ -14,6 +14,6 @@
 
 **Booking**: 7 attributes, 8 methods (covering the functions of CRUD bookings)
 
-**Schedules**: 7 attributes, 8 methods (covering the functions of CRUD schedules)
+**Schedule**: 7 attributes, 8 methods (covering the functions of CRUD schedules)
 
 **Message**: 5 attributes, 5 methods (covering the functions of messaging)
