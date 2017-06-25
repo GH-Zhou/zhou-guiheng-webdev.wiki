@@ -1,7 +1,7 @@
-Welcome to the zhou-guiheng-webdev wiki!
+Welcome to the wiki of zhou-guiheng-webdev!
 
 # Introduction to Myself
-I'm a graduate student at Northeastern University. I have some experience in data mining, information retrieval, and natural language processing. I hope after this course, I can combine it with my previous experience to achieve more.
+I'm a graduate student at Northeastern University, majoring computer science. I have some experience in data mining, information retrieval, web development and natural language processing. I am eager to learn more, to experience more, and to achieve more.
 
 # Purpose of Repository
 This repository is the working space for the course CS5610 Web Development.
