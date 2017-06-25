@@ -3,10 +3,10 @@ _**(NOTE: When you try to fetch the data from this API, there's possibility that
 
 # Introduction to Lufthansa Open API
 Lufthansa Open API offers the following data access:
-1. Reference data about Aircrafts, Airlines, Airports, Countries and Cities (not Lufthansa group specific)
-1. Offers also contains airport lounge information for Lufthansa Group and seat map details from Lufthansa
-1. Operations contains flight status information from Austrian Airlines, Eurowings, Lufthansa and Swiss Airways
-1. Operations also contains schedule information for Lufthansa
+1. Reference data about Aircrafts, Airlines, Airports, Countries and Cities (not Lufthansa group specific);
+1. Offers also contains airport lounge information for Lufthansa Group and seat map details from Lufthansa;
+1. Operations contains flight status information from Austrian Airlines, Eurowings, Lufthansa and Swiss Airways;
+1. Operations also contains schedule information for Lufthansa.
 
 # Description of Project
 As I'm harnessing the API of an airline, the project will present several functions that an airline should have, such as booking / managing flights, or tracking the statuses of flights. An airline will also offer its flight schedules for passengers booking, and the fares (the real fare data requires partnership; thus in this project, the fare data are generated in proportion to the total time of traveling.) The airline functions can be categorized on the users: for a passenger, as mentioned, he/she can plan, retrieve, and track his/her trip; for a crew member, he/she can check the manifest and view the list of crew on certain flights. But the project is not a duplicate of the official website of Lufthansa. What I’m trying to do is to build a more social website. Also, that’s where the current problem of an airline website lies.
@@ -23,18 +23,18 @@ Passengers, who have registered as the frequent flyer members, although offered 
 1. Each flight has many bookings (for passengers) and schedules (for crew);
 1. Each booking has only one flight and is usually accompanied by one or more schedules;
 1. Each schedule has only one flight and is usually accompanied by one or more schedules;
-1. Each message is usually accompanied by one or more messages;
+1. Each message is usually accompanied by one or more messages.
 
 # Human Users
 1. Passenger (PAX);
 1. Cabin Crew Member (CC);
 1. Administrator (Admin);
-1. Anonymous User (AU);
+1. Anonymous User (AU).
 
 ## Goals the users can accomplish
 1. A PAX can search flight schedules, book flights, find bookings, track flight statuses, and chat with other users, delete users;
 1. A CC can track flight statuses, view the manifest of a flight, know who are making up the cabin crew, and learn about the special requests from passengers (like food or lounge);
-1. An Admin can Create/Read/Update/Delete all the domain objects except private messages. But please be careful when CRUD on flights.
+1. An Admin can Create/Read/Update/Delete all the domain objects except private messages. But please be careful when CRUD on flights;
 1. An AU can only track flight statuses either by airport or flight number.
 
 ## Relations with other users
@@ -45,6 +45,6 @@ Passengers, who have registered as the frequent flyer members, although offered 
 
 ## Relations with domain objects
 1. A PAX can book many flights, and send many messages;
-1. A CC can serve in many flights, and send many messages.
-1. An admin can CRUD all the domain objects except private messages.
+1. A CC can serve in many flights, and send many messages;
+1. An admin can CRUD all the domain objects except private messages;
 1. An AU can only track flight statuses.
