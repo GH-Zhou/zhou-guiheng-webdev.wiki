@@ -2,8 +2,13 @@
 ![](https://raw.githubusercontent.com/GH-Zhou/zhou-guiheng-webdev/master/public/project/images/Class%20Diagram%20for%20the%20Project.png)
 
 # Description of Design
-1. Special users (administrator and anonymous user) are not included in the class diagram. Administrator can Create/Read/Update/Delete all the instances of the classes in the diagram. Anonymous user can only view the homepage.
+## Users
+**Passenger**: 14 attributes, 11 methods (covering the functions of booking flights, managing bookings, viewing the passengers on the same flight. sending messages and editing messages)
+**Crew**: 14 attributes, 9 methods (covering the functions of viewing the manifest and crew member lists, sending messages and editing messages)
+**Admin**: 13 attributes, 19 methods (covering the functions of CRUD passengers, crews, flights, bookings, and schedules)
 
-2. Users: **General Passenger (GP)** has at least four attributes _**(name, id, date_of_birth, mileage)**_, and at least three methods _**(bookFlight, searchFlight, askService)**_. **Elite Passenger (EP)** can do all that **GP** can do (by inheriting from **GP**) and are granted two extra methods _**(reserveLounge, orderFoods)**_. **Cabin Crew (CC)** has at least three attributes _**(name, id, airlines)**_, and has at least three methods _**(findCrewMember, showManifest, serve)**_. **CC** can serve **GP/EP**, **GP/EP** can also ask **CC** for service.
-
-3. Domain Objects: **Flight** serves as the main object, has at least 10 attributes _**(flight_no, date, origin, destination, ori_terminal, des_terminal, airlines, status, aicraft, seatmap)**_. It can be directly associated with **GP/EP**, **CC**, **Airlines** _**(IATA_code, name, fleet, flights, cabin_crew)**_, **Airport** _**(IATA_code, name, city, country, position)**_, **Seatmap** _**(rows, columns, characteristics)**_, and **Aircraft** _**(code, name, onboard_equipment)**_. **City** _**(city_code, country_code, position, name, airports)**_, **Country** _**(zone_code, name)**_ and **Lounge** _**(name, airport, city, location, opening_hours, features)**_ can be expanded from **Airport**.
+## Domain Objects
+**Flight**: 24 attributes, 12 methods (covering the functions of interacting with the Lufthansa API, and CRUD flights in local database)
+**Booking**: 7 attributes, 8 methods (covering the functions of CRUD bookings)
+**Schedules**: 7 attributes, 8 methods (covering the functions of CRUD schedules)
+**Message**: 5 attributes, 5 methods (covering the functions of messaging)
