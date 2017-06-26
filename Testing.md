@@ -36,7 +36,9 @@ Steps:
 
 Steps:
 
-   As you already have a list of flights in **Test ii**, you can select a flight by clicking on **More Info** button, and you'll be redirected to the detailed information page for the status of a particular flight.
+   As you already have a list of flights on **Test ii**, you can select a flight by clicking on **More Info** button, and you'll be redirected to the detailed information page for the status of a particular flight.
+Data from API: Detailed Flight Status Information
+Data from local database: A list of Passengers who booked this flight
 
 # Test iv: A user views all domain objects related to the user
 
