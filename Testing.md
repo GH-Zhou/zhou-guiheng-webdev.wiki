@@ -35,15 +35,17 @@ Steps:
    **alice** views the details of the status of a particular flight.
 
 Steps:
+
    As you already have a list of flights in **Test ii**, you can select a flight by clicking **More Info** button, and you'll be redirected to the detailed information page for the status of a particular flight.
 
-# Test iv: A user views all domain objects related to the user.
+# Test iv: A user views all domain objects related to the user
 
 ## Test Example
 
    **alice** views all her bookings. (It's suggested that **Test vi** involving flight booking should be tested first, because if you haven't booked any flight, the page will display "We don't have any booking record for you.")
 
 Steps:
+
    Log in as **alice**, and you can click either "Find Your Trips" in the top navigation bar, or "View your bookings" lie in next to the bottom of the profile page of **alice**.
 
 # Test v: A user views all other users related to the user.
