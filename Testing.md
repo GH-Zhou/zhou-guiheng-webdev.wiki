@@ -57,8 +57,8 @@ Steps:
    **bob** views the manifest and a list of crew members of a particular flight he will serve. (It's suggested that **Test vii** involving schedule creating should be tested first, because if you have no schedule arranged first, the page will display "We don't have any schedule record for you.")
 
 Steps:
-
-   Log in as **bob**, and you can click on either "View Your Schedules" in the top navigation bar, or "View your schedules" button located in the bottom of the profile page of **bob**.
+1. Log in as **bob**, and you can click on either "View Your Schedules" in the top navigation bar, or "View your schedules" button located in the bottom of the profile page of **bob**.
+2. Click on "Details" button of a schedule, and you'll see the the manifest and a list of crew members.
 
 # Test vi: A user related to a domain object
 
