@@ -76,36 +76,116 @@ Steps:
    **admin** adds a schedule for a flight (**bob** as the crew).
 
 Steps:
-1. Log in as **admin**, and there're three ways to get to Administration Page: 1) click on "Administration Page" in the top navigation bar; 2) click on "Admin" (not the bolded one, which directs to the profile page of **admin**) in the top right corner; 3) scroll down to the bottom of profile page, and click on "Administration Page" button.
+1. Log in as **admin**, and there're three ways to get to "Administration Page" (#!/admin): 1) click on "Administration Page" in the top navigation bar; 2) click on "Admin" (not the bolded one, which directs to the profile page of **admin**) in the top right corner; 3) scroll down to the bottom of profile page, and click on "Administration Page" button.
+2. Click on "Schedules" in the list to get to Schedule Management Page(#!/admin/schedule).
+3. Besides the top list group showing a list of schedules, you'll find two other list groups for looking up the available crew and the available flights respectively. Select a crew member and a flight, their information will be loaded on the top list group.
+4. Click **PLUS** to add this schedule.
 
 # Test viii: An admin creates a user
 
-## Test Example
-
-   **admin** creates a user.
-
 Steps:
+1. Logged in as **admin**, go to "Administration Page" (#!/admin) -> "Users" (#!/admin/user).
+2. At lease enter a username, and click on **PLUS** to create a user. The default role of user is **PASSENGER**.
 
 # Test ix: An admin lists all users
 
-## Test Example
-
-   **admin** creates a user.
-
 Steps:
+
+Logged in as **admin**, go to "Administration Page" (#!/admin) -> "Users" (#!/admin/user).
 
 # Test x: An admin edits/updates a particular user
 
-## Test Example
-
-   **admin** creates a user.
-
 Steps:
+1. Logged in as **admin**, go to "Administration Page" (#!/admin) -> "Users" (#!/admin/user).
+2. Select user either by typing the username of a user you want to update, then clicking on **SEARCH** icon (magnifying-glass-like) to retrieve the information from database, or by simply clicking on **PENCIL** icon.
+3. Do some modifications and clicking on **OK** icon.
 
 # Test xi: An admin removes a user
 
-## Test Example
+Steps:
+1. Logged in as **admin**, go to "Administration Page" (#!/admin) -> "Users" (#!/admin/user).
+2. Simply click on **remove** icon.
 
-   **admin** creates a user.
+# Test xii: An admin CRUD bookings
+
+## Create a booking
 
 Steps:
+1. Logged in as **admin**, go to "Administration Page" (#!/admin) -> "Bookings" (#!/admin/booking).
+2. Type a username (e.g. **alice**), (optional to select food and lounge) and then click on **PLUS** icon and you'll be redirected to "Book flights for **alice**" Page (the same UI with "Book your flights" Page).
+3. Repeat Steps 2-3 on **Test vi**.
+4. Finally you'll be redirected to "Manage Bookings" page (#!/admin/booking).
+
+## Read a list of bookings
+
+Steps:
+
+Logged in as **admin**, go to "Administration Page" (#!/admin) -> "Bookings" (#!/admin/booking).
+
+## Update a booking
+
+Steps:
+1. Logged in as **admin**, go to "Administration Page" (#!/admin) -> "Bookings" (#!/admin/booking).
+2. Select a booking by clicking on **PENCIL** icon. When you select a booking, the editing function of the username is disabled because it's not acceptable to change the passenger in an existing booking.
+3. Do some modifications and clicking on **OK** icon.
+
+## Delete a booking
+
+Steps:
+1. Logged in as **admin**, go to "Administration Page" (#!/admin) -> "Bookings" (#!/admin/booking).
+2. Simply click on **remove** icon.
+
+# Test xiii: An admin CRUD schedules
+
+## Create a schedule
+
+Already explained on **Test vii**.
+
+## Read a list of schedules
+
+Steps:
+
+Logged in as **admin**, go to "Administration Page" (#!/admin) -> "Schedules" (#!/admin/schedule).
+
+## Update a schedule
+
+Steps:
+1. Logged in as **admin**, go to "Administration Page" (#!/admin) -> "Schedules" (#!/admin/schedule).
+2. Select a schedule by clicking on **PENCIL** icon.
+3. Do some modifications by selecting another crew member or flight and clicking on **OK** icon.
+
+## Delete a schedule
+
+Steps:
+1. Logged in as **admin**, go to "Administration Page" (#!/admin) -> "Schedules" (#!/admin/schedule).
+2. Simply click on **remove** icon.
+
+# Test xiv: An admin CRUD flights with API
+
+## Create a flight
+
+Steps:
+1. Logged in as **admin**, go to "Administration Page" (#!/admin) -> "Flights" (#!/admin/flight).
+2. Enter valid airport codes for both **Origin** (e.g. FRA, standing for Frankfurt Airport) and **Destination** (e.g. PVG, standing for Shanghai Pudong International Airport), select a valid **Date** of departure. Please note that schedules are available **for today and up to 360 days in the future**, hit **PLUS** icon, and then a list of available flights will show up.
+3. Select a flight by clicking on **Add** button. The flight created in this way is initially not associated with any booking or schedule.
+
+## Read a flight
+
+Steps:
+
+Logged in as **admin**, go to "Administration Page" (#!/admin) -> "Flights" (#!/admin/flight).
+
+## Update a flight
+
+Method: Use the latest flight information obtained from API to update.
+
+Steps:
+1. Logged in as **admin**, go to "Administration Page" (#!/admin) -> "Flights" (#!/admin/flight).
+2. Select a flight by clicking on **PENCIL** icon.
+3. To avoid conflicts with the actual flight information, updating from API is allowed ONLY. After you hit **OK** icon, the controller will use the selected flight number and departure date to make HTTP requests to Lufthansa API for the latest information. There's a **dateUpdated** in the schema of FLIGHT to record the updated date.
+
+## Delete a flight (Not suggested because even a flight is cancelled, its record is still in the database.)
+
+Steps:
+1. Logged in as **admin**, go to "Administration Page" (#!/admin) -> "Flights" (#!/admin/flight).
+2. Simply click on **remove** icon.
