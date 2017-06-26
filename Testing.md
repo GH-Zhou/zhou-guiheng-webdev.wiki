@@ -1,5 +1,5 @@
 # Users
-1. **Anonymous user**.
+1. **Anonymous user**, a user who can only search the flight statuses.
 2. **admin**.
 3. **alice**, a passenger.
 4. **bob**, a crew member.
@@ -7,7 +7,7 @@
 # Test i: A user related to another user
 ## Test Example
 
-**alice** left an message to **admin**, and **admin** replied to that message.
+   **alice** left an message to **admin**, and **admin** replied to that message.
 
 Steps:
 1. Log in as **alice** (#!/login), and you'll be redirected to the profile page (#!/profile) of **alice**;
@@ -20,34 +20,87 @@ Steps:
 
 # Test ii: A user searches for list of domain objects that match a criteria
 
-## Test Example 1
-
-**alice** searches the flight statuses by airport and a list of flights from this airport is shown.
-
-Steps:
-
-## Test Example 2
-
-**alice** searches the flight schedule for booking.
-
-
-Steps:
-
-# Test iii: A user views details of a particular domain object listed in the search results
 ## Test Example
 
-**alice** 
+   **alice** searches the flight statuses by airport and a list of flights from this airport is shown.
 
-Steps
+Steps:
+1. Log in as **alice**, click "Flight Status" in the top navigation bar, and you'll be redirected to "Find Flight Statuses" page.
+2. "by Airport" tab is set as default. Enter a valid **Airport** code (e.g. FRA, standing for Frankfurt), select a valid **Date** and **Time** (e.g. 09:00), choose either **Departures** or **Arrivals**, and hit "Search"; then a list of flights will be shown. Please note that the permitted range for flights returned is **from yesterday until 5 days in the future** in 4 hours ranges.
+
+# Test iii: A user views details of a particular domain object listed in the search results
+
+## Test Example
+
+   **alice** views the details of the status of a particular flight.
+
+Steps:
+   As you already have a list of flights in **Test ii**, you can select a flight by clicking **More Info** button, and you'll be redirected to the detailed information page for the status of a particular flight.
 
 # Test iv: A user views all domain objects related to the user.
 
 ## Test Example
 
-# Test v: A user views all other users related to the user, e.g., a fan sees all their favorite football (soccer) players in their profile page, a social network user sees all other users they are following and sees users that are following them, etc.
-# Test vi: A user related to a domain object, e.g., a user bookmarks their favorite book, a user creates a playlist, a buyer buys a product
-# Test vii: A domain object related to another domain object, e.g., add a song to a playlist, an order that contains several products, a recipe that contains several ingredients, etc.
+   **alice** views all her bookings. (It's suggested that **Test vi** involving flight booking should be tested first, because if you haven't booked any flight, the page will display "We don't have any booking record for you.")
+
+Steps:
+   Log in as **alice**, and you can click either "Find Your Trips" in the top navigation bar, or "View your bookings" lie in next to the bottom of the profile page of **alice**.
+
+# Test v: A user views all other users related to the user.
+
+## Test Example
+
+   **bob** views the manifest and a list of crew members of a particular flight he will serve.
+
+Steps:
+
+# Test vi: A user related to a domain object
+
+## Test Example
+
+   **alice** books a flight.
+
+Steps:
+1. Log in as **alice**, click "Plan Your Trips" in the navigation bar, and you'll be redirected to the "Book your flights" page (#!/booking/new).
+2. Enter valid airport codes for both **Origin** (e.g. FRA, standing for Frankfurt Airport) and **Destination** (e.g. LAX, standing for Los Angeles International Airport), select a valid **Date** of departure. Please note that schedules are available **for today and up to 360 days in the future**, and hit "Find Flights".
+3. Select a flight you like and hit "Book Now" to finish booking.
+4. Finally you'll be redirected to the booking list(#!/booking).
+
+# Test vii: A domain object related to another domain object
+## Test Example
+
+   **admin** adds a schedule for a flight (**bob** as the crew).
+
+Steps:
+
 # Test viii: An admin creates a user
+
+## Test Example
+
+   **admin** creates a user.
+
+Steps:
+
 # Test ix: An admin lists all users
+
+## Test Example
+
+   **admin** creates a user.
+
+Steps:
+
 # Test x: An admin edits/updates a particular user
+
+## Test Example
+
+   **admin** creates a user.
+
+Steps:
+
 # Test xi: An admin removes a user
+
+## Test Example
+
+   **admin** creates a user.
+
+Steps:
